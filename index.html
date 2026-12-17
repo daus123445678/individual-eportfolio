@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Cybersecurity E-Portfolio</title>
+
+<title>Muhammad Firdaus | IoT Security Portfolio</title>
 
 <style>
 * {
@@ -21,6 +22,8 @@ body {
     line-height: 1.7;
 }
 
+/* NAVIGATION */
+
 nav {
     background: #111c30;
     padding: 18px 5%;
@@ -30,6 +33,7 @@ nav {
     position: sticky;
     top: 0;
     z-index: 100;
+    flex-wrap: wrap;
 }
 
 nav h2 {
@@ -39,7 +43,7 @@ nav h2 {
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 18px;
+    margin-left: 15px;
     font-size: 14px;
 }
 
@@ -47,40 +51,69 @@ nav a:hover {
     color: #38bdf8;
 }
 
+/* HERO SECTION */
+
 header {
     min-height: 75vh;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-align: center;
-    padding: 50px 20px;
+    gap: 60px;
+    padding: 70px 10%;
     background: linear-gradient(135deg, #0b1120, #172e4a);
+    flex-wrap: wrap;
 }
 
-header h1 {
-    font-size: 48px;
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
     color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.hero-content h2 {
+    color: #ffffff;
     margin-bottom: 15px;
 }
 
-header p {
-    max-width: 650px;
+.hero-content p {
     color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.profile-photo {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    box-shadow: 0 0 30px rgba(56,189,248,0.25);
 }
 
 .btn {
     display: inline-block;
-    margin-top: 25px;
+    margin-top: 20px;
     padding: 12px 25px;
     background: #0284c7;
     color: white;
     text-decoration: none;
     border-radius: 7px;
+    transition: 0.3s;
 }
+
+.btn:hover {
+    background: #0369a1;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
 
 section {
     padding: 75px 10%;
+    scroll-margin-top: 75px;
 }
 
 .section-title {
@@ -95,12 +128,24 @@ section {
     margin-bottom: 20px;
     border: 1px solid #263d59;
     border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-3px);
 }
 
 .card h3 {
     color: #7dd3fc;
     margin-bottom: 12px;
 }
+
+.card p {
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
 
 .skills {
     display: flex;
@@ -115,8 +160,15 @@ section {
     font-size: 14px;
 }
 
+/* TABLE */
+
+.table-container {
+    overflow-x: auto;
+}
+
 table {
     width: 100%;
+    min-width: 550px;
     border-collapse: collapse;
     background: #162338;
 }
@@ -132,6 +184,8 @@ th {
     background: #1e3a5f;
 }
 
+/* FOOTER */
+
 footer {
     background: #111c30;
     text-align: center;
@@ -139,10 +193,17 @@ footer {
     color: #94a3b8;
 }
 
+/* MOBILE RESPONSIVE */
+
 @media(max-width: 800px) {
+
     nav {
         flex-direction: column;
         gap: 12px;
+    }
+
+    nav div {
+        text-align: center;
     }
 
     nav a {
@@ -150,176 +211,634 @@ footer {
         display: inline-block;
     }
 
-    header h1 {
-        font-size: 34px;
+    header {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .profile-photo {
+        width: 200px;
+        height: 200px;
     }
 
     section {
         padding: 45px 6%;
     }
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
     <h2>My Portfolio</h2>
+
     <div>
         <a href="#about">About</a>
         <a href="#career">Career</a>
         <a href="#security">Security</a>
+        <a href="#future">Future</a>
         <a href="#skills">Skills</a>
         <a href="#plan">Plan</a>
         <a href="#reflection">Reflection</a>
+        <a href="#evidence">Evidence</a>
     </div>
 </nav>
 
-<header>
-    <h1>MY E-PORTFOLIO</h1>
-    <h2>Cybersecurity Career Journey</h2>
-    <p>Individual E-Portfolio | CSA30203 Special Topics in Computer Network Security</p>
-    <a href="#about" class="btn">Explore My Portfolio</a>
+<!-- HERO SECTION -->
+
+<header id="home">
+
+    <div class="hero-content">
+
+        <h1>MUHAMMAD FIRDAUS AIDIL</h1>
+
+        <h2>Future IoT Security Engineer</h2>
+
+        <p>
+            Internet Computing Student at
+            Universiti Sultan Zainal Abidin (UniSZA).
+        </p>
+
+        <p>
+            Passionate about Internet of Things,
+            Computer Networking and Cybersecurity.
+        </p>
+
+        <a href="#about" class="btn">
+            Explore My Portfolio
+        </a>
+
+    </div>
+
+    <img
+        src="profile.jpeg"
+        alt="Muhammad Firdaus Profile Photo"
+        class="profile-photo"
+    >
+
 </header>
 
+<!-- SECTION 1: ABOUT ME -->
+
 <section id="about">
-    <h2 class="section-title">01. Academic Background & Career Direction</h2>
+
+    <h2 class="section-title">
+        01. Academic Background, Interests and Career Direction
+    </h2>
+
     <div class="card">
+
         <h3>About Me</h3>
-        <p>My name is MUHAMMAD FIRDAUS AIDIL BIN ABDULL WAHAB.
-<p>
-I am an Internet Computing student at
-Universiti Sultan Zainal Abidin (UniSZA),
-Faculty of Informatics and Computing.
-</p>
 
-<p>
-My academic interests include computer
-networking, Internet of Things (IoT),
-software development and cybersecurity.
-I enjoy exploring technology and developing
-practical computing solutions.
-</p>
+        <p>
+            My name is Muhammad Firdaus Aidil.
+            I am currently an Internet Computing student
+            at Universiti Sultan Zainal Abidin (UniSZA),
+            Faculty of Informatics and Computing.
+        </p>
 
-<p>
-My career ambition is to become an
-IoT Security Engineer, where I can
-combine my knowledge of IoT technology,
-networking and cybersecurity to protect
-connected devices and digital systems.
-</p>
+        <p>
+            My academic interests include computer networking,
+            Internet of Things (IoT), software development
+            and cybersecurity. I enjoy exploring technology
+            and developing practical computing solutions.
+        </p>
+
+        <p>
+            My career ambition is to become an IoT Security
+            Engineer, where I can combine my knowledge of
+            IoT technology, networking and cybersecurity
+            to protect connected devices and digital systems.
+        </p>
 
     </div>
+
     <div class="card">
+
         <h3>My Technical Interests</h3>
+
         <div class="skills">
             <span class="skill">Internet Computing</span>
-            <span class="skill">Networking</span>
-            <span class="skill">IoT</span>
+            <span class="skill">Computer Networking</span>
+            <span class="skill">Internet of Things</span>
             <span class="skill">Cybersecurity</span>
             <span class="skill">Programming</span>
+            <span class="skill">Problem Solving</span>
         </div>
+
     </div>
+
+    <div class="card">
+
+        <h3>My Existing Skills</h3>
+
+        <p>
+            Programming, basic networking knowledge,
+            IoT project development, teamwork,
+            communication and problem-solving skills.
+        </p>
+
+    </div>
+
 </section>
+
+<!-- SECTION 2: CAREER EXPLORATION -->
 
 <section id="career">
-    <h2 class="section-title">02. Career Exploration</h2>
+
+    <h2 class="section-title">
+        02. Career Exploration
+    </h2>
+
     <div class="card">
-        <h3>IoT Security Engineer</h3>
-        <p>Responsible for protecting connected devices, IoT networks and communication systems.</p>
-        <p><b>Skills:</b> IoT security, networking, embedded systems and encryption.</p>
+
+        <h3>1. IoT Security Engineer</h3>
+
+        <p>
+            Responsible for protecting connected devices,
+            IoT networks and communication systems from
+            cyber threats and unauthorised access.
+        </p>
+
+        <p>
+            <b>Technical Skills:</b>
+            IoT security, networking, embedded systems,
+            encryption and device authentication.
+        </p>
+
+        <p>
+            <b>Professional Skills:</b>
+            Problem-solving, analytical thinking,
+            teamwork and communication.
+        </p>
+
+        <p>
+            <b>Qualifications:</b>
+            Computing or cybersecurity degree and relevant
+            certifications such as CompTIA Security+.
+        </p>
+
+        <p>
+            <b>Industries:</b>
+            Smart manufacturing, healthcare, telecommunications
+            and technology companies.
+        </p>
+
+        <p>
+            <b>Career Progression:</b>
+            Junior IoT Security Engineer →
+            IoT Security Engineer →
+            Senior Security Engineer →
+            Security Architect.
+        </p>
+
     </div>
+
     <div class="card">
-        <h3>Network Security Engineer</h3>
-        <p>Responsible for securing computer networks, monitoring threats and implementing security controls.</p>
-        <p><b>Skills:</b> Firewalls, TCP/IP, VPN, IDS and network monitoring.</p>
+
+        <h3>2. Network Security Engineer</h3>
+
+        <p>
+            Responsible for designing, implementing and
+            maintaining secure computer networks.
+        </p>
+
+        <p>
+            <b>Technical Skills:</b>
+            TCP/IP, firewalls, VPN, IDS/IPS and network monitoring.
+        </p>
+
+        <p>
+            <b>Professional Skills:</b>
+            Communication, troubleshooting and teamwork.
+        </p>
+
+        <p>
+            <b>Qualifications:</b>
+            Computing or networking qualifications and
+            certifications such as CCNA or Security+.
+        </p>
+
+        <p>
+            <b>Industries:</b>
+            Banking, telecommunications, government
+            and IT service providers.
+        </p>
+
+        <p>
+            <b>Career Progression:</b>
+            Network Technician →
+            Network Security Engineer →
+            Senior Engineer →
+            Network Security Architect.
+        </p>
+
     </div>
+
     <div class="card">
-        <h3>Cybersecurity Analyst</h3>
-        <p>Responsible for identifying cyber threats, analysing security incidents and protecting organisational systems.</p>
-        <p><b>Skills:</b> Threat analysis, SIEM, incident response and risk assessment.</p>
+
+        <h3>3. Cybersecurity Analyst</h3>
+
+        <p>
+            Responsible for monitoring security systems,
+            identifying cyber threats and responding
+            to security incidents.
+        </p>
+
+        <p>
+            <b>Technical Skills:</b>
+            SIEM, threat analysis, incident response,
+            vulnerability assessment and security monitoring.
+        </p>
+
+        <p>
+            <b>Professional Skills:</b>
+            Critical thinking, attention to detail,
+            teamwork and communication.
+        </p>
+
+        <p>
+            <b>Qualifications:</b>
+            Computing or cybersecurity qualifications
+            and relevant cybersecurity certifications.
+        </p>
+
+        <p>
+            <b>Industries:</b>
+            Financial institutions, government agencies,
+            healthcare and cybersecurity companies.
+        </p>
+
+        <p>
+            <b>Career Progression:</b>
+            Junior Security Analyst →
+            Cybersecurity Analyst →
+            Senior Analyst →
+            Security Operations Manager.
+        </p>
+
     </div>
+
 </section>
+
+<!-- SECTION 3: SELECTED CAREER -->
 
 <section id="security">
-    <h2 class="section-title">03. My Selected Career & Network Security</h2>
+
+    <h2 class="section-title">
+        03. My Selected Career and Its Relevance to Network Security
+    </h2>
+
     <div class="card">
+
         <h3>My Selected Career: IoT Security Engineer</h3>
-        <p>I am interested in this career because it combines Internet of Things technology, networking and cybersecurity.</p>
-        <p>Network security is important in IoT because connected devices exchange information through networks. These communications must be protected against unauthorised access, data theft and cyberattacks.</p>
-        <p><b>Responsibilities:</b> Device authentication, secure communication, data protection, network monitoring and vulnerability assessment.</p>
+
+        <p>
+            I selected IoT Security Engineer as my preferred
+            career because it combines my interests in
+            Internet of Things technology, computer networking
+            and cybersecurity.
+        </p>
+
+        <p>
+            My academic background in Internet Computing
+            provides a foundation for understanding connected
+            devices, network communication and computing systems.
+        </p>
+
+        <p>
+            Network security is important in IoT because
+            connected devices exchange information through
+            networks. These communications must be protected
+            against unauthorised access, data theft and
+            cyberattacks.
+        </p>
+
+        <h3>Security Responsibilities</h3>
+
+        <ul>
+            <li>Implement secure device authentication.</li>
+            <li>Protect communication using encryption.</li>
+            <li>Identify vulnerabilities in IoT devices.</li>
+            <li>Monitor network activities and suspicious behaviour.</li>
+            <li>Protect sensitive information and user data.</li>
+        </ul>
+
     </div>
+
 </section>
+
+<!-- SECTION 4: FUTURE PROSPECTS -->
 
 <section id="future">
-    <h2 class="section-title">04. Future Prospects & Emerging Developments</h2>
+
+    <h2 class="section-title">
+        04. Future Prospects and Emerging Developments
+    </h2>
+
     <div class="card">
-        <h3>Artificial Intelligence in Cybersecurity</h3>
-        <p>AI can help detect unusual network activities, identify threats and improve security monitoring.</p>
+
+        <h3>1. Artificial Intelligence in Cybersecurity</h3>
+
+        <p>
+            Artificial Intelligence can help security professionals
+            identify unusual network activities, analyse threats
+            and improve security monitoring.
+        </p>
+
+        <p>
+            IoT Security Engineers may need knowledge of
+            AI-assisted threat detection and automated
+            security monitoring.
+        </p>
+
     </div>
+
     <div class="card">
-        <h3>Expansion of IoT Technology</h3>
-        <p>The growing number of connected devices increases the need for stronger authentication, encryption and device protection.</p>
+
+        <h3>2. Expansion of IoT Technology</h3>
+
+        <p>
+            The increasing use of smart devices in healthcare,
+            industries and smart homes creates additional
+            cybersecurity challenges.
+        </p>
+
+        <p>
+            IoT Security Engineers will need stronger skills
+            in device authentication, encryption, secure
+            communication and vulnerability testing.
+        </p>
+
     </div>
+
 </section>
+
+<!-- SECTION 5: SKILLS ASSESSMENT -->
 
 <section id="skills">
-    <h2 class="section-title">05. Transferable Skills & Competency Gaps</h2>
+
+    <h2 class="section-title">
+        05. My Transferable Skills and Competency Gaps
+    </h2>
+
     <div class="card">
+
         <h3>My Current Skills</h3>
-        <p>My academic studies and computing projects have helped me develop programming, problem-solving, teamwork and basic networking knowledge.</p>
+
+        <p>
+            My academic studies and computing projects have
+            helped me develop programming, problem-solving,
+            teamwork and basic networking knowledge.
+            I have also gained practical experience through
+            IoT-related project development.
+        </p>
+
     </div>
+
     <div class="card">
-        <h3>Skills Assessment</h3>
-        <table>
-            <tr><th>Requirement</th><th>Current Capability</th><th>Improvement Needed</th></tr>
-            <tr><td>Programming</td><td>Basic to Intermediate</td><td>Secure coding</td></tr>
-            <tr><td>Networking</td><td>Basic knowledge</td><td>Advanced network security</td></tr>
-            <tr><td>IoT</td><td>Project experience</td><td>IoT security testing</td></tr>
-            <tr><td>Communication</td><td>Developing</td><td>Technical communication</td></tr>
-        </table>
+
+        <h3>Skills and Competency Gap Assessment</h3>
+
+        <div class="table-container">
+
+            <table>
+
+                <tr>
+                    <th>Career Requirement</th>
+                    <th>Current Capability</th>
+                    <th>Evidence</th>
+                    <th>Gap</th>
+                    <th>Improvement Needed</th>
+                </tr>
+
+                <tr>
+                    <td>Programming</td>
+                    <td>Basic to Intermediate</td>
+                    <td>Academic programming projects</td>
+                    <td>Moderate</td>
+                    <td>Secure coding and scripting</td>
+                </tr>
+
+                <tr>
+                    <td>Networking</td>
+                    <td>Basic knowledge</td>
+                    <td>Networking coursework</td>
+                    <td>Moderate</td>
+                    <td>Network security and protocols</td>
+                </tr>
+
+                <tr>
+                    <td>IoT Development</td>
+                    <td>Practical project experience</td>
+                    <td>Smart IoT project</td>
+                    <td>Moderate</td>
+                    <td>IoT device security testing</td>
+                </tr>
+
+                <tr>
+                    <td>Cybersecurity</td>
+                    <td>Basic understanding</td>
+                    <td>Network security studies</td>
+                    <td>High</td>
+                    <td>Encryption and vulnerability assessment</td>
+                </tr>
+
+                <tr>
+                    <td>Communication</td>
+                    <td>Developing</td>
+                    <td>Group assignments and presentations</td>
+                    <td>Minor</td>
+                    <td>Technical communication</td>
+                </tr>
+
+            </table>
+
+        </div>
+
     </div>
+
 </section>
+
+<!-- SECTION 6: DEVELOPMENT PLAN -->
 
 <section id="plan">
-    <h2 class="section-title">06. Personal Career Development Plan</h2>
+
+    <h2 class="section-title">
+        06. My Personal Career Development Plan
+    </h2>
+
     <div class="card">
-        <table>
-            <tr><th>Goal</th><th>Action</th><th>Timeline</th></tr>
-            <tr><td>Improve security knowledge</td><td>Complete introductory cybersecurity training</td><td>3 months</td></tr>
-            <tr><td>Improve networking</td><td>Practise network configuration and security</td><td>6 months</td></tr>
-            <tr><td>Learn IoT security</td><td>Build and test a secure IoT project</td><td>9 months</td></tr>
-            <tr><td>Professional development</td><td>Prepare CV and professional portfolio</td><td>12 months</td></tr>
-        </table>
+
+        <h3>My 12-Month Development Plan</h3>
+
+        <div class="table-container">
+
+            <table>
+
+                <tr>
+                    <th>Goal</th>
+                    <th>Action</th>
+                    <th>Expected Evidence</th>
+                    <th>Timeline</th>
+                </tr>
+
+                <tr>
+                    <td>Improve security fundamentals</td>
+                    <td>Complete introductory cybersecurity training.</td>
+                    <td>Course certificate and notes.</td>
+                    <td>1-3 months</td>
+                </tr>
+
+                <tr>
+                    <td>Improve networking knowledge</td>
+                    <td>Practise network configuration and security using lab exercises.</td>
+                    <td>Practical lab documentation.</td>
+                    <td>4-6 months</td>
+                </tr>
+
+                <tr>
+                    <td>Develop IoT security skills</td>
+                    <td>Build and test a secure IoT project.</td>
+                    <td>Project documentation and demonstration.</td>
+                    <td>7-9 months</td>
+                </tr>
+
+                <tr>
+                    <td>Prepare for professional career</td>
+                    <td>Improve CV, portfolio and apply for internship opportunities.</td>
+                    <td>Updated CV and professional portfolio.</td>
+                    <td>10-12 months</td>
+                </tr>
+
+            </table>
+
+        </div>
+
     </div>
+
 </section>
+
+<!-- SECTION 7: REFLECTION -->
 
 <section id="reflection">
-    <h2 class="section-title">07. Personal Reflection</h2>
+
+    <h2 class="section-title">
+        07. Personal Reflection
+    </h2>
+
     <div class="card">
-        <p>Through this career exploration, I have learned that network security plays an important role in protecting connected devices and digital information.</p>
-        <p>I understand that becoming an IoT Security Engineer requires continuous learning, practical experience and strong technical knowledge.</p>
-        <p>My commitment is to improve my networking and cybersecurity skills through training, practical projects and professional development.</p>
+
+        <h3>What I Have Learned</h3>
+
+        <p>
+            Through this career exploration, I have learned
+            that network security plays an important role
+            in protecting connected devices and digital information.
+        </p>
+
+        <p>
+            I now understand that becoming an IoT Security
+            Engineer requires more than knowledge of IoT
+            development. It also requires strong networking
+            knowledge, security awareness and practical
+            cybersecurity skills.
+        </p>
+
+        <h3>My Strengths and Competency Gaps</h3>
+
+        <p>
+            My existing programming knowledge, academic
+            background in Internet Computing and experience
+            developing IoT projects can support my career journey.
+            However, I still need to improve my knowledge of
+            network security, encryption and IoT vulnerability testing.
+        </p>
+
+        <h3>My Personal Commitment</h3>
+
+        <p>
+            My first commitment is to strengthen my
+            cybersecurity fundamentals through structured
+            learning and practical exercises. I will also
+            continue developing IoT projects to gain practical
+            experience and prepare myself for future employment.
+        </p>
+
     </div>
+
 </section>
+
+<!-- SECTION 8: EVIDENCE AND REFERENCES -->
 
 <section id="evidence">
-    <h2 class="section-title">08. Supporting Evidence & References</h2>
+
+    <h2 class="section-title">
+        08. Supporting Evidence and References
+    </h2>
+
     <div class="card">
+
         <h3>Supporting Evidence</h3>
-        <p>My academic projects, certificates, CV, relevant job advertisements and professional learning activities will be included in this section.</p>
+
+        <p>
+            This section will contain supporting materials
+            that demonstrate my academic development and
+            career preparation.
+        </p>
+
+        <ul>
+            <li>Academic and IoT project documentation.</li>
+            <li>Relevant cybersecurity course certificates.</li>
+            <li>Relevant IoT Security Engineer job advertisements.</li>
+            <li>Professional CV and LinkedIn profile.</li>
+            <li>Practical learning and training evidence.</li>
+        </ul>
+
     </div>
+
     <div class="card">
+
         <h3>References</h3>
-        <p>References and credible sources will be added to support the career information and security-related discussion.</p>
+
+        <p>
+            Credible sources, professional organisations,
+            certification providers and relevant industry
+            reports will be included to support the information
+            presented in this portfolio.
+        </p>
+
+        <p>
+            References will be updated with the actual
+            sources used for the career research.
+        </p>
+
     </div>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
     <p>CSA30203 | Individual E-Portfolio</p>
-    <p>My Cybersecurity Career Journey</p>
+
+    <p>Muhammad Firdaus Aidil | Internet Computing</p>
+
+    <p>My Journey Towards Becoming an IoT Security Engineer</p>
+
+    <p>&copy; 2026 All Rights Reserved.</p>
+
 </footer>
 
 </body>
 </html>
-
